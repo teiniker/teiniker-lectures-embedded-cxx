@@ -1,6 +1,8 @@
 LabExam 2024-12-04: OOP - Electronic Parts Exercise (Simulation)
 -------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Given a base class "Part" which has the following attributes:
 - id:int
 - value:double

@@ -1,6 +1,8 @@
 Exercise: Inheritance - User and Admin
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Given a class diagram: figures/ClassDiagram-User-Inheritance.png
 
 A) Implement the classe "Admin" which inherits from "User" and adds a new 

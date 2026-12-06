@@ -1,6 +1,8 @@
 Exercise: Copy Constructor - Order
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Implement a Copy Constructor for every class:
 
 > Product(const Product& old);

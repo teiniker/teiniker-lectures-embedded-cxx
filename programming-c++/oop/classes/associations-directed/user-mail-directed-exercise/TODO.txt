@@ -1,6 +1,8 @@
 Exercise: Directed Association: User - Mail
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Extend the classes "User" to add a directed association to "Mail". 
 
 A) User ---[1]-> Mail

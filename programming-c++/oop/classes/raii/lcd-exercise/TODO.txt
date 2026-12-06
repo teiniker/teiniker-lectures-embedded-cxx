@@ -1,6 +1,8 @@
 Exercise: Classes and Objects - LCD
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Implement a class "LCD". Make sure you declare the class in "lcd.h" 
 file and implement it in "lcd.cpp" file.
 

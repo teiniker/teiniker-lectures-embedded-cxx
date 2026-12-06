@@ -1,6 +1,8 @@
 Exercise: Array List - Templates
 -------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Given the implementation of an ArrayList of integer values.
 
 Refactor the "array_list.h" to implement a template class 

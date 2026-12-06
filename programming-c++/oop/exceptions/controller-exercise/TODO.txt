@@ -1,6 +1,8 @@
 Exercise: Exception Handling - Controller
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 This example simulates an error case where instantiation of an object is not 
 possible. The "GPIO()" constructor throws a "std::runtime_error exception".
 

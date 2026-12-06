@@ -1,6 +1,8 @@
 Exercise: UserTable
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Create a class "UserTable" that stores a collection of "User" objects:
 
     UserTable ---[*]->User

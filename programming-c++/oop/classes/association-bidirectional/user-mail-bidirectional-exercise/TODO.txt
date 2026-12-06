@@ -1,6 +1,8 @@
 Exercise: Bidirectional Association: User - Mail
 -------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Extend the classes "User" and "Mail" to add a bidirectional association. 
 
     User -[1]---[1]- Mail

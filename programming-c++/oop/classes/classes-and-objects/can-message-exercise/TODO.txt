@@ -1,6 +1,8 @@
 Exercise: C++ Class - CAN Message 
 -------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 A CAN Bus message consists of a CAN message identifier, a data length code,
 and up to 8 data bytes. 
 

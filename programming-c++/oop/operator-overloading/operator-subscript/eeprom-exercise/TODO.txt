@@ -1,6 +1,8 @@
 Exercise: Operator Overloading - Counter (++, --)
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Given the implementation of a "EEPROM" class.
 
 Add the following subscript operator to this class: 

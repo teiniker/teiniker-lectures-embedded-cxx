@@ -1,6 +1,8 @@
 Exercise: Classes and Objects
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Create the missing "eeprom.cpp" file and implement the methods declared
 in "eeprom.h".
 

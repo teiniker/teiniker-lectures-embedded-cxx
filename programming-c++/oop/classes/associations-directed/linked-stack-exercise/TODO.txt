@@ -1,6 +1,8 @@
 Exercise: Stack based on a LinkedList
 --------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Create a class "Stack" that stores a collection of "Node" objects in a 
 LIFO(Last In First Out) way.
     

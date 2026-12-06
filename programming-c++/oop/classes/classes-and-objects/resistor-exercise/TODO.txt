@@ -1,6 +1,8 @@
 Exercise: Classes and Objects - Resistor
 -------------------------------------------------------------------------------
 
+AI mode: implementation-focus
+
 Implement a class "Resistor". Make sure you declare the class in "resistor.h" 
 file and implement it in "resistor.cpp" file.
 
